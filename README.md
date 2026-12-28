@@ -9,27 +9,27 @@ The commits labelled `chore(bot): daily market report` are made by that workflow
 ## Latest report
 
 <!-- LATEST:START -->
-### 2026-12-27
+### 2026-12-28
 
-- **Total crypto market cap:** €1.68 T (▼ -3.95% in 24h, measured in USD)
-- **Bitcoin dominance:** 55.4%
-- **Best of the tracked coins (24h):** Ethereum ▲ +0.39%
-- **Weakest of the tracked coins (24h):** Dogecoin ▼ -1.93%
+- **Total crypto market cap:** €1.68 T (▼ -3.44% in 24h, measured in USD)
+- **Bitcoin dominance:** 54.4%
+- **Best of the tracked coins (24h):** BNB ▼ -1.60%
+- **Weakest of the tracked coins (24h):** XRP ▼ -4.55%
 - **Week:** 5 of 7 tracked coins are up over 7 days.
 
 | Coin | Price | 24h | 7d | 7d range | Market cap |
 |---|---:|---:|---:|---:|---:|
-| Bitcoin (BTC) | €46,309.00 | ▲ +0.21% | ▲ +6.61% | €41,661.23 – €47,016.00 | €931.9 B |
-| Ethereum (ETH) | €1,480.40 | ▲ +0.39% | ▲ +1.98% | €1,353.84 – €1,503.56 | €181.1 B |
-| BNB (BNB) | €436.42 | ▲ +0.14% | ▲ +3.80% | €407.38 – €441.24 | €57.4 B |
-| XRP (XRP) | €0.7471 | ▼ -0.93% | ▲ +1.96% | €0.6870 – €0.7737 | €47.6 B |
-| Solana (SOL) | €56.16 | ▼ -0.21% | ▲ +0.19% | €52.86 – €58.16 | €33.5 B |
-| Dogecoin (DOGE) | €0.0452 | ▼ -1.93% | ▼ -3.20% | €0.0437 – €0.0482 | €7.1 B |
-| Cardano (ADA) | €0.1174 | ▼ -1.40% | ▼ -5.04% | €0.1140 – €0.1254 | €4.4 B |
+| Bitcoin (BTC) | €45,549.00 | ▼ -2.04% | ▲ +7.60% | €41,878.43 – €47,261.12 | €917.0 B |
+| Ethereum (ETH) | €1,449.30 | ▼ -2.55% | ▲ +4.30% | €1,360.90 – €1,511.40 | €177.3 B |
+| BNB (BNB) | €430.51 | ▼ -1.60% | ▲ +4.27% | €409.50 – €443.54 | €56.6 B |
+| XRP (XRP) | €0.7131 | ▼ -4.55% | ▲ +1.46% | €0.6905 – €0.7778 | €45.5 B |
+| Solana (SOL) | €55.49 | ▼ -1.75% | ▲ +2.25% | €53.14 – €58.46 | €33.1 B |
+| Dogecoin (DOGE) | €0.0443 | ▼ -2.12% | ▼ -1.29% | €0.0439 – €0.0484 | €7.0 B |
+| Cardano (ADA) | €0.1149 | ▼ -2.13% | ▼ -3.11% | €0.1144 – €0.1249 | €4.3 B |
 
-![7-day performance](charts/2026-12-27.svg)
+![7-day performance](charts/2026-12-28.svg)
 
-**Recent reports:** [2026-12-27](reports/2026/12/2026-12-27.md) · [2026-12-26](reports/2026/12/2026-12-26.md) · [2026-12-25](reports/2026/12/2026-12-25.md) · [2026-12-24](reports/2026/12/2026-12-24.md) · [2026-12-23](reports/2026/12/2026-12-23.md) · [2026-12-22](reports/2026/12/2026-12-22.md) · [2026-12-21](reports/2026/12/2026-12-21.md)
+**Recent reports:** [2026-12-28](reports/2026/12/2026-12-28.md) · [2026-12-27](reports/2026/12/2026-12-27.md) · [2026-12-26](reports/2026/12/2026-12-26.md) · [2026-12-25](reports/2026/12/2026-12-25.md) · [2026-12-24](reports/2026/12/2026-12-24.md) · [2026-12-23](reports/2026/12/2026-12-23.md) · [2026-12-22](reports/2026/12/2026-12-22.md)
 <!-- LATEST:END -->
 
 ## How it works
